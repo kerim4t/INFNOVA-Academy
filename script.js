@@ -1,4 +1,4 @@
-// Get search input
+
 const searchInput = document.getElementById("searchInput");
 
 // Get all course cards
